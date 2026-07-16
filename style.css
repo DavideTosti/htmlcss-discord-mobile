@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(25 29 123);
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    padding-bottom: 45px;
+    padding-left: 40px;
+    padding-right: 40px;
+    gap: 25px;
+    align-items: center
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 90px;
+}
+
+img {
+    width: 100%;
+}
+
+h1,
+h2 {
+    font-family: "Sigmar", sans-serif;
+}
+
+p,
+button {
+    font-family: "DM Sans", sans-serif;
+}
+
+button {
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    padding: 15px;
+    width: 80%;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-browser {
+    background-color: #5865f2;
+    color: #fbeefc;
+}
+
+.btn-download {
+    background-color: #fff;
+}
+
+.card {
+    background: linear-gradient(300deg, #616bf8, #5d64d1, #2f3086);
+    padding: 90px 45px 90px 45px;
+    border-radius: 20px;
+    position: relative;
+}
+
+video {
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+section>h2,
+section>p,
+section>video {
+    margin-top: 25px;
+}
+
+#discord-cube,
+#eyes {
+    width: 40%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
